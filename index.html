@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bài đọc song ngữ</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background-color: #ffd6ba;
+  padding: 15px;
+  color: #7a4e3e;
+}
+
+.header-left {
+  position: absolute;
+  left: 15px;
+}
+
+.header-left a {
+  text-decoration: none;
+  color: #7a4e3e;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.header-left a:hover {
+  color: #ff6b6b;
+}
+
+.header-center {
+  font-size: 26px;
+  text-align: center;
+}
+
+body {
+  font-family: Arial;
+  background-color: #fff8f0;
+  margin: 0;
+  text-align: center;
+}
+
+/* HEADER */
+header {
+  background-color: #ffd6ba;
+  padding: 15px;
+  color: #7a4e3e;
+}
+
+.header-center {
+  font-size: 28px;
+}
+
+/* BUTTON */
+.controls {
+  margin: 20px;
+}
+
+button {
+  padding: 10px 16px;
+  margin: 5px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #a0e7e5;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #ffb3ba;
+}
+
+/* CONTENT */
+.container {
+  width: 80%;
+  margin: auto;
+  text-align: left;
+  font-size: 22px;
+}
+
+.pair {
+  margin-bottom: 12px;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.pair.active {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transform: scale(1.02);
+}
+
+/* EN */
+.en {
+  background: #d8f3dc;
+  padding: 12px;
+}
+
+/* VI */
+.vi {
+  background: #e3fdfd;
+  padding: 12px;
+  font-style: italic;
+  display: none;
+}
+
+/* footer */
+footer {
+  margin-top: 30px;
+  padding: 20px;
+  background: #fff0e1;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="header-left">
+    <a href="https://ketng91.github.io/khoathpt_Luyendocsongngu/#">
+      <i class="fa-solid fa-house"></i> Home
+    </a>
+  </div>
+
+  <div class="header-center">
+    LUYỆN ĐỌC DỊCH - Green skills gap 2
+  </div>
+</header>
+
+<div class="controls">
+  <button onclick="autoPlay()">▶ Auto đọc</button>
+  <button onclick="stopAuto()">⏹ Dừng</button>
+
+<button onclick="toggleAllVI()" id="toggleBtn">Hiện bản dịch</button>
+</div>
+
+<div class="container">
+
+<div class="pair" onclick="toggleVI(this)">
+  The United Kingdom is currently dealing with a serious green skills gap, a structural bottleneck that threatens the transition toward a circular economy and the attainment of net-zero targets.
+  <div class="vi">(Vương quốc Anh hiện đang đối mặt với một khoảng trống kỹ năng xanh nghiêm trọng, một nút thắt mang tính cấu trúc đe dọa quá trình chuyển đổi sang nền kinh tế tuần hoàn và việc đạt được mục tiêu phát thải ròng bằng không.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  Despite the existence of a substantial pool of hundreds of thousands of unemployed graduates, a stark misalignment persists between academic output and industry requirements.
+  <div class="vi">(Mặc dù tồn tại một lực lượng lớn gồm hàng trăm nghìn cử nhân thất nghiệp, vẫn có sự lệch pha rõ rệt giữa đầu ra giáo dục và yêu cầu của ngành công nghiệp.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  This discrepancy is exacerbated by an ageing workforce and an increasing demand for advanced digital and data capabilities; yet, the sector remains hamstrung by its inability to effectively bridge this green skills gap between available talent and evolving technical requirements.
+  <div class="vi">(Sự chênh lệch này càng trầm trọng hơn do lực lượng lao động già hóa và nhu cầu ngày càng tăng về kỹ năng số và dữ liệu tiên tiến; tuy nhiên, ngành này vẫn bị kìm hãm bởi việc không thể thu hẹp hiệu quả khoảng cách kỹ năng xanh giữa nguồn nhân lực sẵn có và các yêu cầu kỹ thuật đang thay đổi.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  This deficit is rooted in multifaceted barriers to entry, chief among them being a pervasive reputational stigma.
+  <div class="vi">(Sự thiếu hụt này bắt nguồn từ nhiều rào cản gia nhập, trong đó nổi bật nhất là định kiến tiêu cực lan rộng.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  The waste management sector is frequently misconstrued as a domain of manual labour rather than a hub for professional consultancy, compliance, and technological innovation.
+  <div class="vi">(Ngành quản lý rác thải thường bị hiểu sai là lĩnh vực lao động tay chân thay vì một trung tâm của tư vấn chuyên môn, tuân thủ quy định và đổi mới công nghệ.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  Consequently, many high-calibre candidates overlook these career pathways, deterred by a lack of visibility and the daunting “experience trap” - whereby entry-level roles paradoxically demand beforehand work experience.
+  <div class="vi">(Hệ quả là nhiều ứng viên chất lượng cao bỏ qua con đường nghề nghiệp này, bị cản trở bởi sự thiếu minh bạch và “bẫy kinh nghiệm” đáng sợ — khi các vị trí đầu vào lại yêu cầu kinh nghiệm làm việc trước đó.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  This negative perception creates a psychological barrier that prevents top-tier students from even considering environmental engineering.
+  <div class="vi">(Nhận thức tiêu cực này tạo ra rào cản tâm lý khiến sinh viên xuất sắc không cân nhắc đến ngành kỹ thuật môi trường.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  Furthermore, the long and uncertain nature of graduate recruitment processes often drives prospective recruits away from environmental sectors before they can secure a foothold.
+  <div class="vi">(Hơn nữa, quy trình tuyển dụng kéo dài và không chắc chắn thường khiến các ứng viên tiềm năng rời bỏ lĩnh vực môi trường trước khi có cơ hội ổn định vị trí.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  Addressing this disconnect necessitates a holistic, whole-career approach rather than piecemeal interventions.
+  <div class="vi">(Để giải quyết sự lệch pha này cần một cách tiếp cận toàn diện xuyên suốt sự nghiệp thay vì các biện pháp rời rạc.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  While intern programmes and practical placements offer vital channels for entry, long-term success hinges on robust collaboration between academia, industry, and regulators.
+  <div class="vi">(Mặc dù các chương trình thực tập và trải nghiệm thực tế tạo cơ hội quan trọng để gia nhập, thành công lâu dài phụ thuộc vào sự hợp tác chặt chẽ giữa học thuật, doanh nghiệp và cơ quan quản lý.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  Strategic initiatives, such as those identifying future-facing skills in artificial intelligence and resource efficiency, aim to recalibrate educational provisions with actual industry demand.
+  <div class="vi">(Các sáng kiến chiến lược, chẳng hạn như xác định kỹ năng tương lai trong trí tuệ nhân tạo và hiệu quả tài nguyên, nhằm điều chỉnh chương trình đào tạo phù hợp với nhu cầu thực tế của ngành.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  Ultimately, unless the sector can successfully demystify its roles and narrow the green skills gap, the structural reform required for a sustainable future will remain frustratingly out of reach.
+  <div class="vi">(Cuối cùng, nếu ngành không thể làm rõ bản chất công việc và thu hẹp khoảng cách kỹ năng xanh, những cải cách cấu trúc cần thiết cho một tương lai bền vững sẽ vẫn khó đạt được.)</div>
+</div>
+
+<footer>© Lớp Anh thầy Kết</footer>
+
+<script>
+let showAll = false;
+
+function toggleAllVI() {
+  const viList = document.querySelectorAll('.vi');
+  const btn = document.getElementById('toggleBtn');
+
+  showAll = !showAll;
+
+  viList.forEach(v => {
+    v.style.display = showAll ? 'block' : 'none';
+  });
+
+  btn.innerText = showAll ? 'Ẩn bản dịch' : 'Hiện bản dịch';
+}
+
+/* ===== TOGGLE DỊCH TỪNG CÂU ===== */
+function toggleVI(el) {
+  const vi = el.querySelector('.vi');
+  vi.style.display = (vi.style.display === 'block') ? 'none' : 'block';
+}
+
+/* ===== SPEECH ===== */
+function speak(text) {
+  const utter = new SpeechSynthesisUtterance(text);
+  utter.lang = 'en-US';
+  utter.rate = 0.9;
+  speechSynthesis.speak(utter);
+}
+
+/* DOUBLE CLICK ĐỂ NGHE */
+document.querySelectorAll('.pair').forEach(pair => {
+  pair.addEventListener('dblclick', () => {
+    const text = pair.querySelector('.en').innerText;
+    speechSynthesis.cancel();
+    speak(text);
+  });
+});
+
+/* ===== AUTO ĐỌC ===== */
+let index = 0;
+let interval;
+
+function autoPlay() {
+  const pairs = document.querySelectorAll('.pair');
+  index = 0;
+
+  speechSynthesis.cancel();
+
+  interval = setInterval(() => {
+    if (index >= pairs.length) {
+      clearInterval(interval);
+      return;
+    }
+
+    const text = pairs[index].querySelector('.en').innerText;
+    speak(text);
+
+    index++;
+  }, 3500);
+}
+
+function stopAuto() {
+  clearInterval(interval);
+  speechSynthesis.cancel();
+}
+</script>
+
+</body>
+</html>
